@@ -66,16 +66,19 @@ def embed_logo(qr_img: Image.Image, logo_path: str, box_size: int) -> Image.Imag
         (qr_height - bg_size) // 2,
     )
 
-    # 在二维码上绘制白色圆角矩形背景
+    # 在二维码上绘制白色圆角方形背景
     from PIL import ImageDraw
     draw = ImageDraw.Draw(qr_img)
-    draw.ellipse(
+    # 圆角半径为边长的15%
+    corner_radius = int(bg_size * 0.15)
+    draw.rounded_rectangle(
         [
             bg_pos[0],
             bg_pos[1],
             bg_pos[0] + bg_size,
             bg_pos[1] + bg_size,
         ],
+        radius=corner_radius,
         fill="white",
     )
 

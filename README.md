@@ -121,7 +121,7 @@ uv run gen_qrcode.py -u https://github.com -o github_qr.png -s small
 
 - 支持常见图像格式（PNG、JPG 等）
 - Logo 会自动缩放至二维码尺寸的约 1/5
-- Logo 居中显示，带有白色圆形底衬以确保可读性
+- Logo 居中显示，带有白色方形圆角底衬以确保可读性
 - 建议使用正方形或接近正方形的 Logo
 - 建议使用带透明通道的 PNG 格式以获得最佳效果
 
