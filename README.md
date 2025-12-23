@@ -15,7 +15,7 @@
 
 ### 前置要求
 
-- Python 3.13+
+- Python 3.12+
 - [uv](https://github.com/astral-sh/uv) 包管理器
 
 ### 安装方式

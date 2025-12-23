@@ -46,7 +46,7 @@ uv pip uninstall qrcode-generator
 - **`pyproject.toml`**: 定义项目元数据、依赖和命令行脚本入口点
   - 入口点: `gen-qrcode = "gen_qrcode:main"`
   - 构建后端: `hatchling`
-  - Python 版本要求: `>=3.13`
+  - Python 版本要求: `>=3.12`
 
 ### 尺寸预设
 ```python

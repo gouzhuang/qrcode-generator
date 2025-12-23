@@ -2,7 +2,7 @@
 name = "qrcode-generator"
 version = "0.1.0"
 description = "命令行二维码生成工具"
-requires-python = ">=3.13"
+requires-python = ">=3.12"
 dependencies = [
     "pillow>=12.0.0",
     "qrcode[pil]>=8.2",
