@@ -91,6 +91,9 @@ uv run gen_qrcode.py -u https://example.com -o qrcode.png
 | `--output` | `-o` | 否 | 输出 PNG 文件路径（默认：qrcode.png） |
 | `--size` | `-s` | 否 | 二维码尺寸，见下文尺寸说明（默认：large） |
 | `--logo` | `-l` | 否 | Logo 文件路径（可选） |
+| `--logo-size-ratio` | - | 否 | Logo 尺寸占二维码的比例（默认：0.2） |
+| `--logo-bg-ratio` | - | 否 | Logo 背景尺寸系数（默认：1.2） |
+| `--corner-radius-ratio` | - | 否 | 圆角半径占边长的比例（默认：0.15） |
 | `--help` | `-h` | 否 | 显示帮助信息 |
 
 ### 尺寸预设
